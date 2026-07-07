@@ -18,17 +18,17 @@
 </head>
 <body>
 
-<header class="site-header">
-        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
             <span class="material-symbols-outlined">menu</span>
         </button>
 
         <div class="logo">
-            <img src="img/vinyl.png" alt="Brasa Vinil Logo" style="border-radius: 50%;">
+            <img src="img/vinyl.png" alt="Brasa Vinil" loading="eager">
             <a href="#inicio">Brasa Vinil</a>
         </div>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Menu principal">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#destaques">Destaques</a></li>
@@ -38,61 +38,49 @@
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#galeria">Galeria</a></li>
                 <li><a href="#contato">Contato</a></li>
+                <li><a href="cart.html">Carrinho</a></li>
             </ul>
         </nav>
 
         <div class="search desktop-only">
             <form action="#" method="GET" class="search-form">
-                <input class="search-txt" type="text" placeholder="O que você precisa?">
+                <input class="search-txt" type="search" placeholder="O que você precisa?" aria-label="Buscar produtos">
                 <button type="submit">Ir</button>
             </form>
         </div>
 
-<<<<<<< HEAD
-        <nav class="media">
-            <ul>
-                <li class="material-symbols-outlined ico">favorite</li>
-                <li class="material-symbols-outlined ico">account_circle</li>
-                <li class="material-symbols-outlined ico">shopping_bag</li>
-            </ul>
-        </nav>
-=======
-        <div class="media">
-            <span class="material-symbols-outlined ico">favorite</span>
-            <span class="material-symbols-outlined ico">account_circle</span>
-            <span class="material-symbols-outlined ico">shopping_bag</span>
+        <div class="media" aria-label="Atalhos rápidos">
+            <button type="button" class="icon-btn" aria-label="Favoritos">
+                <span class="material-symbols-outlined ico">favorite</span>
+            </button>
+            <button type="button" class="icon-btn" aria-label="Minha conta">
+                <span class="material-symbols-outlined ico">account_circle</span>
+            </button>
+            <a class="icon-link" href="cart.html" aria-label="Abrir carrinho">
+                <span class="material-symbols-outlined ico">shopping_bag</span>
+            </a>
         </div>
->>>>>>> 2c98b27bc80fece73d4527b3025c9618f4bf96b9
     </header>
 
     <main>
-<section id="inicio" class="hero-section">
+        <section id="inicio" class="hero-section" aria-labelledby="hero-title">
             <div class="hero-slider">
                 <div class="slide hero">
                     <div class="container hero-container">
                         <div class="hero-text">
-                            <h1>Do analógico para a alma!</h1>
-                            <p>O chiado da agulha é o batimento do verdadeiro rock'n'roll.<br>
-                               Sinta a vibração dos clássicos. Edições originais e limitadas.<br>
-                               O seu som, a sua história.<br>
-                            <br>#longliverocknroll 🎸</p>
+                            <h1 id="hero-title">Do analógico para a alma!</h1>
+                            <p>O chiado da agulha é o batimento do verdadeiro rock'n'roll. Sinta a vibração dos clássicos em edições originais e limitadas. O seu som, a sua história.</p>
                         </div>
-                        <img src="img/vinil-tocando.jpg" alt="Coleção de Vinis" class="hero-img">
+                        <img src="img/vinil-tocando.jpg" alt="Coleção de vinis em destaque" class="hero-img">
                     </div>
                 </div>
                 <div class="slide hero">
                     <div class="container hero-container">
                         <div class="hero-text">
-<<<<<<< HEAD
                             <h2>Acessórios Profissionais</h2>
-=======
-                            <h1>Acessórios Profissionais</h1>
->>>>>>> 2c98b27bc80fece73d4527b3025c9618f4bf96b9
-                            <p>Aulas de riffs ou shows completos: cordas, cabos e palhetas que<br>
-                               aguentam o peso da sua palhetada. O timbre perfeito.<br>
-                            <br>#playhard 🤘</p>
+                            <p>Aulas de riffs ou shows completos: cordas, cabos e palhetas que aguentam o peso da sua palhetada. O timbre perfeito para cada apresentação.</p>
                         </div>
-                        <img src="img/palhetas.jpeg" alt="Toca Discos e Acessórios" class="hero-img">
+                        <img src="img/palhetas.jpeg" alt="Palhetas e acessórios musicais" class="hero-img">
                     </div>
                 </div>
             </div>
@@ -105,33 +93,37 @@
             <div class="galeria container">
                 <article class="item">
                     <img src="img/in-thecourt-vynil.webp" alt="Vinil Raro" class="imgg" loading="lazy">
-                    <p class="info-item">Discos Raros</p>
+                    <h3 class="info-item">Discos Raros</h3>
                 </article>
                 <article class="item">
                     <img src="img/camisa-pink-floyd.png" alt="Camiseta Vintage" class="imgg" loading="lazy">
-                    <p class="info-item">Camisetas Vintage</p>
+                    <h3 class="info-item">Camisetas Vintage</h3>
                 </article>
                 <article class="item">
                     <img src="img/capotraste.webp" alt="Cordas" class="imgg" loading="lazy">
-                    <p class="info-item">Acessórios</p>
+                    <h3 class="info-item">Acessórios</h3>
                 </article>
             </div>
         </section>
 
         <section id="vinis" class="closet">
-            <div class="novi_title container ">
+            <div class="novi_title container">
                 <h2 class="title-txt">Vinis Clássicos</h2>
             </div>
             
             <div class="closet-wrapper container">
                 <article class="closet_container">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/abbey-road-vynil.webp" alt="Abbey Road" loading="lazy">
                         </figure>
                         <div class="description">
-                            <p class="title">The Beatles - Abbey Road (Remaster)</p>
-                            <h2 class="price">R$ 249,90</h2>
+                            <button
+                                type="button"
+                                class="title title-link"
+                                data-product-modal="abbey-road"
+                            >The Beatles - Abbey Road (Remaster)</button>
+                            <p class="price">R$ 249,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -145,12 +137,16 @@
 
                 <article class="closet_container">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/led-iv-vynil.webp" alt="Led Zeppelin" loading="lazy">
                         </figure>
                         <div class="description">
-                            <p class="title">Led Zeppelin - IV (Prensagem UK)</p>
-                            <h2 class="price">R$ 450,00</h2>
+                            <button
+                                type="button"
+                                class="title title-link"
+                                data-product-modal="led-iv"
+                            >Led Zeppelin - IV (Prensagem UK)</button>
+                            <p class="price">R$ 450,00</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -160,16 +156,18 @@
                         </div>
                     </div>
                 </article>
-<<<<<<< HEAD
-                
                 <article class="closet_container">
                     <div class="closet-block">
-                        <figure>
-                            <img src="img/led-iv-vynil.webp" alt="Led Zeppelin" loading="lazy">
+                        <figure class="product-media">
+                            <img src="img/in-thecourt-vynil.webp" alt="Disco clássico de rock progressivo" loading="lazy">
                         </figure>
                         <div class="description">
-                            <p class="title">merda</p>
-                            <h2 class="price">R$ 450,00</h2>
+                            <button
+                                type="button"
+                                class="title title-link"
+                                data-product-modal="crimson-king"
+                            >King Crimson - In the Court of the Crimson King</button>
+                            <p class="price">R$ 399,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -179,15 +177,18 @@
                         </div>
                     </div>
                 </article>
-                
                 <article class="closet_container">
                     <div class="closet-block">
-                        <figure>
-                            <img src="img/led-iv-vynil.webp" alt="Led Zeppelin" loading="lazy">
+                        <figure class="product-media">
+                            <img src="img/disco-beatles.webp" alt="Disco clássico dos Beatles" loading="lazy">
                         </figure>
                         <div class="description">
-                            <p class="title">Júpiter Maçã</p>
-                            <h2 class="price">R$ 450,00</h2>
+                            <button
+                                type="button"
+                                class="title title-link"
+                                data-product-modal="sgt-pepper"
+                            >The Beatles - Sgt. Pepper's Deluxe</button>
+                            <p class="price">R$ 429,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -197,13 +198,34 @@
                         </div>
                     </div>
                 </article>
-                
-=======
->>>>>>> 2c98b27bc80fece73d4527b3025c9618f4bf96b9
             </div>
         </section>
 
-<section id="vestuario" class="closet bg-dark">
+        <div class="product-modal" data-product-modal-shell hidden>
+            <div class="product-modal__backdrop" data-product-modal-close></div>
+            <section class="product-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" tabindex="-1">
+                <button type="button" class="product-modal__close" data-product-modal-close aria-label="Fechar detalhe do produto">×</button>
+                <div class="product-modal__grid">
+                    <figure class="product-modal__media">
+                        <img src="img/abbey-road-vynil.webp" alt="">
+                    </figure>
+                    <div class="product-modal__content">
+                        <p class="product-modal__kicker">Vinil clássico</p>
+                        <h2 id="product-modal-title">Produto</h2>
+                        <p class="product-modal__price" data-product-modal-price>R$ 0,00</p>
+                        <p class="product-modal__description" data-product-modal-description></p>
+                        <ul class="product-modal__meta" data-product-modal-meta></ul>
+                        <div class="product-modal__actions">
+                            <button class="btn-buy" type="button">ADICIONAR NA SACOLA</button>
+                            <button class="btn-buy modal-close-action" type="button" data-product-modal-close>Fechar e voltar</button>
+                            <a class="secondary-action" href="cart.html">Ir para o carrinho</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section id="vestuario" class="closet bg-dark">
             <div class="novi_title container ">
                 <h2 class="title-txt text-light">Vestuário Oficial</h2>
             </div>
@@ -212,12 +234,12 @@
                 
                 <article class="closet_container_slide">
                     <div class="closet-block bg-white">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/camisa-black-sabbath.webp" alt="Camiseta Psicodélica">
                         </figure>
                         <div class="description">
-                            <p class="title">Camiseta Black Sabbath World Tour 1978</p>
-                            <h2 class="price">R$ 99,90</h2>
+                            <h3 class="title">Camiseta Black Sabbath World Tour 1978</h3>
+                            <p class="price">R$ 99,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -232,12 +254,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block bg-white">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/camisa-led-1971.webp" alt="Camiseta Led Zeppelin">
                         </figure>
                         <div class="description">
-                            <p class="title">Camiseta Led Zeppelin 1971 Tour</p>
-                            <h2 class="price">R$ 119,90</h2>
+                            <h3 class="title">Camiseta Led Zeppelin 1971 Tour</h3>
+                            <p class="price">R$ 119,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -252,12 +274,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block bg-white">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/camisa-joy-division.webp" alt="Camiseta Post-Punk">
                         </figure>
                         <div class="description">
-                            <p class="title">Camiseta Post-Punk Vintage 79</p>
-                            <h2 class="price">R$ 99,90</h2>
+                            <h3 class="title">Camiseta Post-Punk Vintage 79</h3>
+                            <p class="price">R$ 99,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -272,12 +294,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block bg-white">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/prism-art.jpg" alt="Camiseta Pink Floyd">
                         </figure>
                         <div class="description">
-                            <p class="title">Camiseta Pink Floyd - Prism Art</p>
-                            <h2 class="price">R$ 119,90</h2>
+                            <h3 class="title">Camiseta Pink Floyd - Prism Art</h3>
+                            <p class="price">R$ 119,90</p>
                         </div>
                         <div class="action-area">
                             <div class="sizes">
@@ -301,12 +323,12 @@
                 
                 <article class="closet_container_slide">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/capotraste-aco.webp" alt="Capotraste de Aço">
                         </figure>
                         <div class="description">
-                            <p class="title">Capotraste de Aço c/ Palhetas</p>
-                            <h2 class="price">R$ 65,00</h2>
+                            <h3 class="title">Capotraste de Aço c/ Palhetas</h3>
+                            <p class="price">R$ 65,00</p>
                         </div>
                         <div class="action-area">
                             <button class="btn-buy" type="button" style="margin-top: 30px;">ADICIONAR</button>
@@ -316,12 +338,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/capotraste-madeira.webp" alt="Capotraste de Madeira">
                         </figure>
                         <div class="description">
-                            <p class="title">Capotraste de Madeira para Violão</p>
-                            <h2 class="price">R$ 89,90</h2>
+                            <h3 class="title">Capotraste de Madeira para Violão</h3>
+                            <p class="price">R$ 89,90</p>
                         </div>
                         <div class="action-area">
                             <button class="btn-buy" type="button" style="margin-top: 30px;">ADICIONAR</button>
@@ -331,12 +353,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/corda-aco.webp" alt="Encordoamento">
                         </figure>
                         <div class="description">
-                            <p class="title">Encordoamento Violão Aço 0.10</p>
-                            <h2 class="price">R$ 55,00</h2>
+                            <h3 class="title">Encordoamento Violão Aço 0.10</h3>
+                            <p class="price">R$ 55,00</p>
                         </div>
                         <div class="action-area">
                             <button class="btn-buy" type="button" style="margin-top: 30px;">ADICIONAR</button>
@@ -346,12 +368,12 @@
 
                 <article class="closet_container_slide">
                     <div class="closet-block">
-                        <figure>
+                        <figure class="product-media">
                             <img src="img/slide-vidro.jpg" alt="Slide de Vidro">
                         </figure>
                         <div class="description">
-                            <p class="title">Slide de Vidro Acústico Premium</p>
-                            <h2 class="price">R$ 45,00</h2>
+                            <h3 class="title">Slide de Vidro Acústico Premium</h3>
+                            <p class="price">R$ 45,00</p>
                         </div>
                         <div class="action-area">
                             <button class="btn-buy" type="button" style="margin-top: 30px;">ADICIONAR</button>
@@ -375,20 +397,17 @@
                         <p>Respiramos classic rock, blues e psicodelia. Seja bem-vindo à nossa garagem.</p>
                         
                         <div class="accordion" style="margin-top: 20px;">
-                            <button class="accordion-btn">Temos loja física?</button>
-                            <div class="accordion-panel"><p>Sim! Ficamos na região central, abertos de Seg a Sáb.</p></div>
-                        </div>
-<<<<<<< HEAD
-                        <div class="accordion" style="margin-top: 20px;">
-                            <button class="accordion-btn">Garantia de manutenção</button>
-                            <div class="accordion-panel"><p>SEM GARANTIA</p></div>
+                            <button class="accordion-btn" type="button">Temos loja física?</button>
+                            <div class="accordion-panel"><p>Sim. Ficamos na região central, abertos de segunda a sábado.</p></div>
                         </div>
                         <div class="accordion" style="margin-top: 20px;">
-                            <button class="accordion-btn">Horário de funcionamento</button>
-                            <div class="accordion-panel"><p>Sim! Ficamos na região central, abertos de Seg a Sáb.</p></div>
+                            <button class="accordion-btn" type="button">Qual a política de garantia?</button>
+                            <div class="accordion-panel"><p>Todos os produtos seguem as condições de troca descritas na loja e no atendimento.</p></div>
                         </div>
-=======
->>>>>>> 2c98b27bc80fece73d4527b3025c9618f4bf96b9
+                        <div class="accordion" style="margin-top: 20px;">
+                            <button class="accordion-btn" type="button">Horário de funcionamento</button>
+                            <div class="accordion-panel"><p>De segunda a sábado, das 10h às 19h.</p></div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -417,10 +436,26 @@
             </div>
             
             <div class="contato_content container">
-                <div class="email-info">
-                    <h2 class="contato_h2">Atendimento</h2>
-                    <h3>contato@brasavinil.com.br</h3>
-                    <p>WhatsApp: (11) 90000-0000</p>
+                <div class="contact-details">
+                    <article class="contact-card">
+                        <h3 class="contato_h2">Atendimento</h3>
+                        <p class="contact-mail">contato@brasavinil.com.br</p>
+                        <p>WhatsApp: (11) 90000-0000</p>
+                        <p><strong>Endereço:</strong> Rua da Harmonia, 154 - Centro, São Paulo/SP</p>
+                        <p><strong>Horário:</strong> Segunda a sábado, das 10h às 19h</p>
+                    </article>
+
+                    <article class="contact-map-card">
+                        <h3 class="contato_h2">Como chegar</h3>
+                        <p>Estamos na região central, com fácil acesso para quem vem de metrô, ônibus ou carro.</p>
+                        <iframe
+                            class="contact-map"
+                            title="Mapa de localização da Brasa Vinil"
+                            src="https://www.google.com/maps?q=Rua%20da%20Harmonia%20154%20Centro%20Sao%20Paulo&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </article>
                 </div>
                 
                 <form id="form-contato" class="form-estilizado" method="POST" action="#">
@@ -467,6 +502,7 @@
     <footer>
         <div class="container footer-content">
             <p>Copyright © <script>document.write(new Date().getFullYear())</script> Brasa Vinil®</p>
+            <p>Rua da Harmonia, 154 - Centro, São Paulo/SP | Seg a Sáb, 10h às 19h</p>
             <div class="redes-sociais">
                 <span class="material-symbols-outlined">camera_alt</span>
                 <span class="material-symbols-outlined">thumb_up</span>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carrinho de compras da Brasa Vinil com discos, roupas e acessórios de rock.">
+    <title>Carrinho de compras | Brasa Vinil</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@500;700&family=Spicy+Rice&family=Work+Sans:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="cart-page">
+
+    <header class="site-header">
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <div class="logo">
+            <img src="img/vinyl.png" alt="Brasa Vinil" loading="eager">
+            <a href="index.html#inicio">Brasa Vinil</a>
+        </div>
+
+        <nav class="site-nav" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="index.html#vinis">Vinis</a></li>
+                <li><a href="index.html#vestuario">Vestuário</a></li>
+                <li><a href="index.html#acessorios">Acessórios</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li><a href="cart.html" aria-current="page">Carrinho</a></li>
+            </ul>
+        </nav>
+
+        <div class="media" aria-label="Atalhos rápidos">
+            <button type="button" class="icon-btn" aria-label="Favoritos">
+                <span class="material-symbols-outlined ico">favorite</span>
+            </button>
+            <button type="button" class="icon-btn" aria-label="Minha conta">
+                <span class="material-symbols-outlined ico">account_circle</span>
+            </button>
+            <a class="icon-link" href="cart.html" aria-label="Abrir carrinho">
+                <span class="material-symbols-outlined ico">shopping_bag</span>
+            </a>
+        </div>
+    </header>
+
+    <main data-cart-page>
+        <section class="cart-hero">
+            <div class="container">
+                <div class="hero-banner">
+                    <p class="title-txt">Checkout</p>
+                    <h1>Seu carrinho de compras</h1>
+                    <p>Revise os itens da sua sacola, ajuste as quantidades e finalize seu pedido com a identidade da Brasa Vinil.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cart-layout container" aria-labelledby="cart-items-title">
+            <article class="cart-items">
+                <h2 id="cart-items-title">Itens na sacola</h2>
+
+                <article class="cart-item" data-cart-item data-unit-price="249.9">
+                    <figure class="cart-item__media">
+                        <img src="img/abbey-road-vynil.webp" alt="The Beatles - Abbey Road">
+                    </figure>
+                    <div class="cart-item__content">
+                        <div class="cart-item__top">
+                            <div>
+                                <h3 class="cart-item__title">The Beatles - Abbey Road (Remaster)</h3>
+                                <p class="cart-item__meta">Formato: LP | Edição limitada</p>
+                            </div>
+                            <p class="cart-item__price" data-line-total>R$ 249,90</p>
+                        </div>
+
+                        <div class="cart-item__controls">
+                            <div class="qty-control" aria-label="Controle de quantidade">
+                                <button class="qty-btn" type="button" data-qty-action="decrease" aria-label="Diminuir quantidade">-</button>
+                                <span class="qty-value" data-quantity-value>1</span>
+                                <button class="qty-btn" type="button" data-qty-action="increase" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                            <button class="cart-remove" type="button" data-remove-item>Remover</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cart-item" data-cart-item data-unit-price="119.9">
+                    <figure class="cart-item__media">
+                        <img src="img/camisa-led-1971.webp" alt="Camiseta Led Zeppelin 1971 Tour">
+                    </figure>
+                    <div class="cart-item__content">
+                        <div class="cart-item__top">
+                            <div>
+                                <h3 class="cart-item__title">Camiseta Led Zeppelin 1971 Tour</h3>
+                                <p class="cart-item__meta">Tamanho: G | Estampa oficial</p>
+                            </div>
+                            <p class="cart-item__price" data-line-total>R$ 119,90</p>
+                        </div>
+
+                        <div class="cart-item__controls">
+                            <div class="qty-control" aria-label="Controle de quantidade">
+                                <button class="qty-btn" type="button" data-qty-action="decrease" aria-label="Diminuir quantidade">-</button>
+                                <span class="qty-value" data-quantity-value>1</span>
+                                <button class="qty-btn" type="button" data-qty-action="increase" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                            <button class="cart-remove" type="button" data-remove-item>Remover</button>
+                        </div>
+                    </div>
+                </article>
+            </article>
+
+            <aside class="cart-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Resumo do pedido</h2>
+
+                <div class="summary-list">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong data-cart-subtotal>R$ 369,80</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Frete</span>
+                        <strong data-cart-shipping data-value="24.9">R$ 24,90</strong>
+                    </div>
+                    <div class="summary-row summary-total">
+                        <span>Total</span>
+                        <strong data-cart-total>R$ 394,70</strong>
+                    </div>
+                </div>
+
+                <button class="btn-buy" type="button">Finalizar compra</button>
+                <a class="secondary-action" href="index.html#vinis">Continuar comprando</a>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>Copyright © <script>document.write(new Date().getFullYear())</script> Brasa Vinil®</p>
+            <div class="redes-sociais">
+                <span class="material-symbols-outlined">camera_alt</span>
+                <span class="material-symbols-outlined">thumb_up</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
